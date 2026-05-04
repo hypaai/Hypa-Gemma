@@ -15,7 +15,7 @@
 
 ## About
 
-HyPA Gemma is the home for **Hypa Intelligence** research on adapting Google's Gemma family into a genuinely useful multilingual assistant for **low-resource and underrepresented languages**—not only one region or language family. The first release in this repository is **Hypa-Gemma4 E2B**, a fine-tune of Google DeepMind's **Gemma 4 E2B-it** (2.3B effective parameters, 128K context) aimed at **multilingual language understanding**—translation, language detection, dictionary-style help, and related tasks—while keeping the stack **aligned with tool-aware and agentic use** (function-calling–friendly behavior where the base model supports it). This release covers sixteen languages, including twelve languages of Nigeria alongside English, French, and Spanish.
+HyPA Gemma is the home for **Hypa Intelligence** research on adapting Google's Gemma family into a genuinely useful multilingual assistant for **low-resource and underrepresented languages**—not only one region or language family. The first release in this repository is **Hypa-Gemma4 E2B**, a fine-tune of Google DeepMind's **Gemma 4 E2B-it** (2.3B effective parameters, 128K context) aimed at **multilingual language understanding**—translation, language detection, dictionary-style help, and related tasks—while keeping the stack **aligned with tool-aware and agentic use** (function-calling–friendly behavior where the base model supports it). This release covers **seventeen** languages: **fourteen** languages of Nigeria alongside English, French, and Spanish.
 
 We believe multilingualism is the most underrated alignment problem in AI. A model that cannot communicate with a Yoruba farmer, a Hausa journalist, an Igbo student, an Annang grandmother, or an Idoma trader is not actually **general-purpose** for **underrepresented languages** more broadly. It is an Anglophone assistant with party tricks. Every time the field pushes the frontier without bringing **low-resource and underrepresented** languages along, we widen that gap. We think that is a problem worth working on directly, in the open.
 
@@ -48,11 +48,12 @@ The first model produced by this research line. A fine-tune of Google's [Gemma 4
 | **Runtime** | 7.41 days (~$646 in compute) |
 | **Total steps** | 248,862 (1 epoch, effective batch size 64) |
 | **Best eval checkpoint** | step 40,000 (eval loss 3.128) |
+| **Languages (this release)** | 17 (14 in Nigeria + English, French, Spanish) |
 | **License** | Apache 2.0 |
 
 ### Languages covered
 
-English, Annang (ann), Efik (efi), Eggon (ego), Spanish (es), French (fr), Hausa (ha), Ibibio (ibb), Idoma (idm), Igala (igl), Igbo (ig), Nupe (nup), Pidgin (pg), Tiv (tiv), Urhobo (urh), Yoruba (yo).
+English, Annang (ann), Efik (efi), Ebira (ebi), Eggon (ego), Spanish (es), French (fr), Hausa (ha), Ibibio (ibb), Idoma (idm), Igala (igl), Igbo (ig), Nupe (nup), Pidgin (pg), Tiv (tiv), Urhobo (urh), Yoruba (yo).
 
 Several of these languages, including Annang, Eggon, Idoma, Igala, Nupe, and Urhobo, have either never been formally represented in a large-scale fine-tuning corpus before, or had no settled ISO-style code at the time we needed one.
 
