@@ -137,7 +137,7 @@ Datasets released under the `hypaai` Hugging Face organization are subject to th
 
 <div align="center">
 
-**Hypa AI** • [Website](https://hypa.ai) • [Hugging Face](https://huggingface.co/hypaai) • [Blog](https://medium.com/@ccibeekeoc42)
+**Hypa AI** • [Website](https://hypaintelligence.com) • [Hugging Face](https://huggingface.co/hypaai) • [Blog](https://medium.com/@ccibeekeoc42)
 
 *Multilingualism is not a feature. It is a prerequisite for AI that represents all of us.*
 
