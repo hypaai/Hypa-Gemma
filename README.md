@@ -1,6 +1,6 @@
 <div align="center">
 
-# HyPA Gemma
+# Hypa Gemma
 
 **Hypa Intelligence's open research repository for fine-tuning Gemma into a multilingual, tool-aware assistant for low-resource and underrepresented languages.**
 
@@ -15,7 +15,7 @@
 
 ## About
 
-HyPA Gemma is the home for **Hypa Intelligence** research on adapting Google's Gemma family into a genuinely useful multilingual assistant for **low-resource and underrepresented languages**—not only one region or language family. The first release in this repository is **Hypa-Gemma4 E2B**, a fine-tune of Google DeepMind's **Gemma 4 E2B-it** (2.3B effective parameters, 128K context) aimed at **multilingual language understanding**—translation, language detection, dictionary-style help, and related tasks—while keeping the stack **aligned with tool-aware and agentic use** (function-calling–friendly behavior where the base model supports it). This release covers **seventeen** languages: **fourteen** languages of Nigeria alongside English, French, and Spanish.
+Hypa Gemma is the home for **Hypa Intelligence** research on adapting Google's Gemma family into a genuinely useful multilingual assistant for **low-resource and underrepresented languages**, not only one region or language family. The first release in this repository is **Hypa-Gemma4 E2B**, a fine-tune of Google DeepMind's **Gemma 4 E2B-it** (2.3B effective parameters, 128K context) aimed at **multilingual language understanding**: translation, language detection, dictionary-style help, and related tasks, while keeping the stack **aligned with tool-aware and agentic use** (function-calling-friendly behavior where the base model supports it). This release covers **seventeen** languages: **fourteen** languages of Nigeria alongside English, French, and Spanish.
 
 We believe multilingualism is the most underrated alignment problem in AI. A model that cannot communicate with a Yoruba farmer, a Hausa journalist, an Igbo student, an Annang grandmother, or an Idoma trader is not actually **general-purpose** for **underrepresented languages** more broadly. It is an Anglophone assistant with party tricks. Every time the field pushes the frontier without bringing **low-resource and underrepresented** languages along, we widen that gap. We think that is a problem worth working on directly, in the open.
 
@@ -36,7 +36,7 @@ We plan to add more notebooks (e.g. data pipeline), deployment examples (`handle
 
 ## Hypa-Gemma4 E2B at a glance
 
-The first model produced by this research line. A fine-tune of Google's [Gemma 4 E2B-it](https://huggingface.co/google/gemma-4-E2B) for multilingual translation, language detection, dictionary tasks, and related instruction-following—consistent with the **tool-aware, multilingual** focus described in our public write-up.
+The first model produced by this research line. A fine-tune of Google's [Gemma 4 E2B-it](https://huggingface.co/google/gemma-4-E2B) for multilingual translation, language detection, dictionary tasks, and related instruction-following, consistent with the **tool-aware, multilingual** focus described in our public write-up.
 
 | Item | Value |
 |---|---|
@@ -62,11 +62,11 @@ Several of these languages, including Annang, Eggon, Idoma, Igala, Nupe, and Urh
 - 🤗 **Merged model (16-bit)**: [hypaai/Hypa-Gemma4-E2B-v1](https://huggingface.co/hypaai/Hypa-Gemma4-E2B-v1)
 - 🤗 **LoRA adapter checkpoints**: [hypaai/Hypa-Gemma4-E2B-v1-LoRAs](https://huggingface.co/hypaai/Hypa-Gemma4-E2B-v1-LoRAs)
 - 📊 **TensorBoard metrics**: [TensorBoard on HF](https://huggingface.co/hypaai/Hypa-Gemma4-E2B-v1-LoRAs/tensorboard)
-- 📦 **Training data (public subset)**: [hypaai/Hypa-Text-10k](https://huggingface.co/datasets/hypaai/Hypa-Text-10k) — see also [all Hypa datasets & models](https://huggingface.co/hypaai)
+- 📦 **Training data (public subset)**: [hypaai/Hypa-Text-10k](https://huggingface.co/datasets/hypaai/Hypa-Text-10k) - see also [all Hypa datasets & models](https://huggingface.co/hypaai)
 
 ## Blog post
 
-The full write-up—architecture, training curves, eval-loss / overfitting discussion, and what we would do differently next time—is published as:
+The full write-up (architecture, training curves, eval-loss / overfitting discussion, and what we would do differently next time) is published as:
 
 - **[Tuning Gemma 4 for multilingual and tool-aware language understanding](https://hypaintelligence.com/updates/tuning-gemma-4-for-multilingual-and-tool-aware-language-understanding)** (canonical, [Hypa Intelligence](https://hypaintelligence.com/))
 - **[Mirror on Hashnode](https://hypa-intelligence.hashnode.dev/tuning-gemma-4-for-multilingual-and-tool-aware-language-understanding)** (same article, alternate host)
